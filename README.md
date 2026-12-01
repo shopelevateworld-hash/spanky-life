@@ -1,2 +1,3 @@
-# spanky-life
-SPANKY LIFE — A virtual money, lifestyle and gaming experience powered by the BANK OF SPANKY universe.
+# SPANKY LIFE
+
+A virtual-money lifestyle and gaming playground in the BANK OF SPANKY universe. Entertainment only; no real-money value.
